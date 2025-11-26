@@ -1,0 +1,54 @@
+touch requirements.txt
+```
+(or `type nul > requirements.txt` on Windows)
+
+**Then open it and paste this:**
+```
+Flask==3.0.0
+Werkzeug==3.0.1
+```
+
+Save the file.
+
+---
+
+## **STEP 7: Create .gitignore**
+
+Create another file called `.gitignore` (note the dot at the beginning)
+
+**Paste this into it:**
+```
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Flask
+instance/
+.webassets-cache
+
+# Environment variables
+.env
+.flaskenv
